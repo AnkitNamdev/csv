@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 
 mongoose
-  .connect("mongodb+srv://ankitnamdev:ankit000@cluster0.hwntfnq.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
+  .connect(process.env.MONGODB_URI)
   .then(() => {
     console.log("Data base connect successfully");
   })
